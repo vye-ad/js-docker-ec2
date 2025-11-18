@@ -1,13 +1,10 @@
 {
-  "name": "node-express-ec2-docker",
+  "name": "js-docker-ec2",
   "version": "1.0.0",
-  "description": "Simple Express app for EC2 Docker deployment",
   "main": "app.js",
   "scripts": {
     "start": "node app.js"
   },
-  "author": "",
-  "license": "ISC",
   "dependencies": {
     "express": "^4.21.0"
   }
